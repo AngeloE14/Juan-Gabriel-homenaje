@@ -8,11 +8,6 @@
  */
 
 "use strict";
-
-/**
- * Detecta si el dispositivo es de bajo recurso para adaptar el rendimiento.
- * Solo ayuda a ajustar tiempos y carga.
- */
 let _rendimientoCache = null;
 
 export function obtenerRendimientoDispositivo() {
@@ -462,6 +457,7 @@ export function inicializarAudioFondo() {
     "audios/fue un placer conocerte.mp3",
     "audios/pero que necesidad.mp3",
     "audios/insensible.mp3",
+    "audios/hasta que te conoci.mp3",
     "audios/de mi enamorate.mp3",
     "audios/es mejor.mp3",
     "audios/dejame vivir.mp3",
