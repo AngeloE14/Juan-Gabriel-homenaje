@@ -11,6 +11,7 @@ import { inicializarArtistasCarousel, inicializarFragmentosCarousel } from './ar
 import { inicializarLightbox } from './lightbox.js?v=2';
 import { inicializarBotonSubir } from './back-to-top.js';
 import { inicializarBocadilloNavegacion } from './nav-speech-bubble.js';
+import { inicializarCuentaRegresivaFilmografia } from './filmografia-countdown.js';
 
 function inicializarRetratoDiscografia() {
   const section = document.querySelector('#discografia');
@@ -67,6 +68,7 @@ document.addEventListener("DOMContentLoaded", function () {
   marcarEnlaceActivo();
   inicializarNavegacion();
   inicializarBocadilloNavegacion();
+  inicializarCuentaRegresivaFilmografia();
   reproducirIntroAlCargar();
   inicializarRetratoDiscografia();
 
