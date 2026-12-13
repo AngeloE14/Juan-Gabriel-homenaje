@@ -464,7 +464,6 @@ export function inicializarAudioFondo() {
     "audios/perdoname olvidalo.mp3",
     "audios/no discutamos.mp3",
     "audios/juro que nunca volvere.mp3",
-    "audios/dimelo.mp3",
     "audios/siempre estoy pensando en ti.mp3",
     "audios/el dia que me acaricies llorare.mp3",
     "audios/inocente pobre amigo.mp3"
