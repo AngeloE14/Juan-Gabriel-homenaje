@@ -33,6 +33,7 @@ export function inicializarCuentaRegresivaFilmografia() {
     unidades.segundos.textContent = String(segundos).padStart(2, '0');
 
     if (restante === 0) {
+      reloj.hidden = true;
       window.clearInterval(intervalo);
     }
   };
