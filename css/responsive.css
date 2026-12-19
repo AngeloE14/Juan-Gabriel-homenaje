@@ -951,25 +951,21 @@
   }
 
   .multimedia-grid {
-    /* El contenedor es display:flex (no grid), por lo que un
-       grid-template-columns aquí no tenía ningún efecto y las tarjetas
-       seguían en tira horizontal. Para lograr UNA sola columna real
-       hay que cambiar la dirección del flex. */
+    /* Conserva la galería en una sola línea horizontal también en móvil. */
     width: 100%;
-    flex-direction: column;
+    flex-direction: row;
     gap: 16px;
     padding-inline: 12px;
-    overflow-x: hidden;              /* ya no hay desplazamiento horizontal */
+    overflow-x: auto;
   }
 
   .multimedia-card {
-    /* En móvil cada tarjeta ocupa su fila completa, sin comprimirse
-       ni dejarse ver como franja lateral del carrusel. */
-    width: 100%;
-    max-width: 480px;
-    margin-inline: auto;
+    /* Cada tarjeta conserva su ancho y permanece en la misma fila. */
+    width: auto;
+    max-width: none;
+    margin-inline: 0;
     min-width: 0;
-    flex: 0 0 auto;
+    flex: 0 0 clamp(300px, 80vw, 410px);
   }
 
   .multimedia-card p {
