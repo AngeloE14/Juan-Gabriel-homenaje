@@ -891,8 +891,8 @@
   }
 
   .discografia-gallery {
-    width: min(100%, 900px);              /* ocupa todo el ancho disponible hasta 900px */
-    grid-template-columns: repeat(3, minmax(120px, 1fr));  /* 3 columnas de mínimo 120px */
+    width: min(100%, 900px);
+    grid-template-columns: repeat(3, minmax(120px, 1fr));
     gap: 14px;
   }
 
@@ -908,23 +908,21 @@
 }
 
 /* ==========================================================================
-   DISCOGRAFÍA - CAMBIO A 2 COLUMNAS (640px o menos)
+   DISCOGRAFÍA - AJUSTE DEL RETRATO EN MÓVIL (640px o menos)
    ==========================================================================
-   En móvil la galería de álbumes se reduce a 2 columnas.
-   Los álbumes con efectos especiales (transform, span) se resetearan
-   a su estado normal para que quepan en el grid.
+   La galería de álbumes conserva las reglas base de escritorio.
    ========================================================================== */
 @media (max-width: 640px) {
   .discografia-gallery {
-    width: min(100%, 560px);              /* ocupa hasta 560px de ancho */
-    grid-template-columns: repeat(2, minmax(120px, 1fr));  /* 2 columnas iguales */
+    width: min(100%, 560px);
+    grid-template-columns: repeat(2, minmax(120px, 1fr));
     gap: 12px;
   }
 
   .album-frame {
-    transform: none !important;           /* quita cualquier efecto 3D o rotación */
-    grid-column: span 1 !important;       /* cada álbum ocupa 1 columna (sin destacados) */
-    grid-row: span 1 !important;          /* cada álbum ocupa 1 fila */
+    transform: none !important;
+    grid-column: span 1 !important;
+    grid-row: span 1 !important;
   }
 
   .discografia-retrato {

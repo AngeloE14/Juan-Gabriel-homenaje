@@ -154,11 +154,38 @@
     margin-bottom: 20px;
   }
 
-  .filmografia-grid {
+  .filmografia-scroll {
     width: 100%;
-    max-width: 360px;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 16px 12px;
+    overflow-x: auto;
+    overflow-y: visible;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    touch-action: pan-x pan-y;
+  }
+
+  .filmografia-scroll::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+
+  .filmografia-grid {
+    width: max-content;
+    max-width: none;
+    margin: 0;
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 16px;
+    padding: 0 12px 12px;
+  }
+
+  .film-card {
+    flex: 0 0 clamp(180px, 58vw, 230px);
+  }
+
+  /* La tira horizontal conserva una tarjeta por elemento, como la galería de artistas. */
+  .filmografia-grid > .film-card {
+    width: clamp(180px, 58vw, 230px);
   }
 
   .film-card__runtime {
